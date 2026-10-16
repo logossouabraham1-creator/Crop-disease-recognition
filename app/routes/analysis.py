@@ -19,7 +19,7 @@ router = APIRouter()
 async def analyze_crop(image: UploadFile = File(...)):
     """
     Receive a plant image, validate it, and request
-    a preliminary crop health assessment from Kimi.
+    a preliminary crop health assessment from Gemini.
     """
 
     try:
@@ -42,7 +42,7 @@ async def analyze_crop(image: UploadFile = File(...)):
                 detail=str(error),
             ) from error
 
-        # 3. Send the validated image to Kimi.
+        # 3. Send the validated image to Gemini.
         try:
             assessment = await analyze_crop_image(
                 image_bytes=image_bytes,
