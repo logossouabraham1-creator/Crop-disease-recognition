@@ -51,6 +51,8 @@ Start it:
 
 ```bash
 python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+
+Or visit: https://crop-disease-recognition.onrender.com/
 ```
 
 Open `http://127.0.0.1:8000/`, pick a clear leaf photo (JPEG, PNG, or WebP, under about 5 MB), and hit Analyze Image.
